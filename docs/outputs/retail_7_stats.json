@@ -1,9 +1,9 @@
 {
   "key": "RETAIL-7",
-  "pct_intraday": -0.56,
-  "updated_at": "2026/12/18 15:20",
+  "pct_intraday": 0.11,
+  "updated_at": "2026/12/21 12:50",
   "unit": "pct",
-  "last_level": 994.38,
+  "last_level": 1001.06,
   "tickers": [
     "8267.T",
     "9983.T",
